@@ -265,3 +265,28 @@ git add .             // everything at the present folder level.
 git add --all         // everything in the repo at any level.
 ```
 
+
+---
+---
+🔄️🔄️🔄️🔄️🔄️
+Again
+
+### 1. Basic
+```
+git --version
+
+git status 
+    |
+    V
+git init
+
+
+```
+### 2. `pwd`
+### 3. 
+### 4. 
+### 5. 
+### 6. 
+### 7. 
+### 8. 
+### 9. 
