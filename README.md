@@ -282,8 +282,17 @@ git init
 
 
 ```
-### 2. `pwd`
-### 3. 
+### 2. git checkout commit & git stash 
+
+```
+                               main
+                                ↓                                
+  → →--c1--c2--c3--c4--c5--c6--c7
+```
+### 3. alt codes
+>keep alt pressed then  enter number   
+• alt + 7  
+≈ alt + 247 
 ### 4. 
 ### 5. 
 ### 6. 
