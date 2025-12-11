@@ -293,7 +293,16 @@ git init
 >keep alt pressed then  enter number   
 • alt + 7  
 ≈ alt + 247 
-### 4. 
+### 4. commit msg
+```
+Instruction style message
+It should answer,
+If applied to the codebase this commit will fix ....
+  - Modify readme
+  - add footer
+  - add navbar
+  - 
+```
 ### 5. 
 ### 6. 
 ### 7. 
