@@ -1,1 +1,6 @@
 codeline1
+
+
+- in these examples pratice how to delete files from commit number reference
+- how to edit commit messages 
+- can we just delete commits 
