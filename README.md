@@ -303,7 +303,13 @@ If applied to the codebase this commit will fix ....
   - add navbar
   - 
 ```
-### 5. 
+### 5. make 10 files at a time using bash
+
+```
+for i in {1..10};do
+  echo -e "codeline$i" > file$i.txt
+done
+```
 ### 6. 
 ### 7. 
 ### 8. 
