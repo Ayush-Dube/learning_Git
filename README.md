@@ -310,7 +310,20 @@ for i in {1..10};do
   echo -e "codeline$i" > file$i.txt
 done
 ```
-### 6. 
+### 6. git undo
+
+#### rebase is actually for editing commit history
+```
+ git rebase -i --root
+In the interactive rebase editor, modify the commits as follows:
+
+pick abc1234 Start secret project
+s def5678 Fix typo in project name
+r ghi9101 Add project codename
+pick jkl2345 Add project description
+```
+
+
 ### 7. 
 ### 8. 
 ### 9. 
