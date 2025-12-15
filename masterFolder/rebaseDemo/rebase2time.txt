@@ -4,5 +4,6 @@ Code line 2
 code line 3 
 Code line 4
 
-Buggy codeLines
+removed by rebase (Buggy codeLines)
 codelines  5 
+codelines  6 
