@@ -324,6 +324,80 @@ pick jkl2345 Add project description
 ```
 
 
-### 7. 
-### 8. 
+### 7. rebase process
+```
+- The message (rebaseDemoX47|REBASE 5/8) indicates that you are in the middle of a rebase and need to complete the current step before proceeding.
+
+ Edit the Current Commit
+If the current step requires you to edit the commit, make the necessary changes to the code. For example:
+Open the file(s) you need to modify.
+Make the required changes.
+Stage the changes using:
+
+-
+
+```
+- Edit the Current Commit
+If the current step requires you to edit the commit, make the necessary changes to the code. For example:
+Open the file(s) you need to modify.
+Make the required changes.
+Stage the changes using:
+`git add <file>`
+
+Amend the commit using:
+`git commit --amend`
+
+Continue the Rebase
+Once you have finished editing the current commit, continue the rebase process by running
+`git rebase --continue`
+
+Handle Subsequent Steps  
+
+If the next steps involve editing or rewording other commits, Git will pause the rebase again for you to make the necessary changes. Repeat the process:
+Make changes.
+Stage them with `git add`.  
+Amend the commit with `git commit --amend`.  
+Continue the rebase with `git rebase --continue`.
+ 
+Handle Subsequent Steps  
+
+4. Handle Subsequent Steps
+If the next steps involve editing or rewording other commits, Git will pause the rebase again for you to make the necessary changes. Repeat the process:
+Make changes.
+Stage them with git add.
+Amend the commit with git commit --amend.
+Continue the rebase with git rebase --continue.
+
+
+5. Abort the Rebase (if needed)
+If you encounter issues and want to abort the rebase, you can ru
+
+`git rebase --abort`
+
+- This will return your branch to the state it was in before the rebase started  
+
+. Verify the Rebase
+Once the rebase is complete, verify the commit history using  
+
+
+
+
+
+### 8. more stash
+```
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   README.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        notes.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+Imagine at this point you need to quickly switch to a different task, but you're not ready to commit these changes. This is where git stash comes in handy!
+
+#### Sometimes, you might realize that the changes you stashed should actually be on their own branch. Git makes this easy with the git stash branch command.
 ### 9. 
